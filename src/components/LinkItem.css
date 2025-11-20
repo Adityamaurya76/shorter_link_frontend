@@ -1,0 +1,188 @@
+.link-item {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+  transition: box-shadow 0.2s;
+}
+
+.link-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.link-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.link-code {
+  font-size: 1.25rem;
+  color: #646cff;
+}
+
+.link-code strong {
+  font-weight: 600;
+}
+
+.link-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.copy-button,
+.delete-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.copy-button {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.copy-button:hover:not(:disabled) {
+  background-color: #e0e0e0;
+}
+
+.delete-button {
+  background-color: #fee;
+  color: #c33;
+  font-size: 1rem;
+}
+
+.delete-button:hover:not(:disabled) {
+  background-color: #fdd;
+}
+
+.delete-button:disabled,
+.copy-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.link-urls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.short-url,
+.target-url {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.label {
+  font-size: 0.85rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.link-urls a {
+  color: #646cff;
+  text-decoration: none;
+  word-break: break-all;
+  transition: color 0.2s;
+}
+
+.link-urls a:hover {
+  color: #535bf2;
+  text-decoration: underline;
+}
+
+.link-stats {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.stat-value {
+  font-size: 0.9rem;
+  color: #333;
+  font-weight: 500;
+}
+
+.delete-confirm {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #fff5f5;
+  border: 1px solid #fcc;
+  border-radius: 6px;
+}
+
+.delete-confirm p {
+  margin: 0 0 0.75rem 0;
+  color: #c33;
+  font-weight: 500;
+}
+
+.delete-confirm-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.confirm-delete {
+  background-color: #c33;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.confirm-delete:hover:not(:disabled) {
+  background-color: #a22;
+}
+
+.confirm-delete:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cancel-delete {
+  background-color: #e0e0e0;
+  color: #333;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.cancel-delete:hover:not(:disabled) {
+  background-color: #d0d0d0;
+}
+
+.cancel-delete:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
